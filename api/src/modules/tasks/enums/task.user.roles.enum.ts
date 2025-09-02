@@ -1,0 +1,6 @@
+export enum TaskUserRolesEnum {
+    CREATOR = "CREATOR",
+    RESPONSIBLE = "RESPONSIBLE",
+    OBSERVER = "OBSERVER",
+    CO_PERFORMER = "CO_PERFORMER",
+}

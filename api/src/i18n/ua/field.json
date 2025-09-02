@@ -1,0 +1,8 @@
+{
+  "STATUS": "Статус",
+  "ACCESS_TYPE": "Вид доступу",
+  "EMPLOYEE_TYPE": "Тип працівника",
+  "FIRST_NAME": "Ім'я",
+  "LAST_NAME": "Прізвище",
+  "PASSWORD": "Пароль"
+}

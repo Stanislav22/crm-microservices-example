@@ -1,0 +1,8 @@
+{
+  "STATUS": "Status",
+  "ACCESS_TYPE": "Access type",
+  "EMPLOYEE_TYPE": "Employee type",
+  "FIRST_NAME": "First name",
+  "LAST_NAME": "Last name",
+  "PASSWORD": "Password"
+}

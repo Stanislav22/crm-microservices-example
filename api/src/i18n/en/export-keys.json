@@ -1,0 +1,93 @@
+{
+  "header": {
+    "User": "User",
+    "Firstname": "First name",
+    "Lastname": "Last name",
+    "Surname": "Surname",
+    "Position": "Position",
+    "Phone": "Phone",
+    "E-mail": "E-mail",
+    "City": "City",
+    "Country": "Country",
+    "Qualification": "Qualification",
+    "Departments": "Department",
+    "Managers": "Manager",
+    "Sex": "Sex",
+    "Birthday": "Birthday",
+    "Employment": "Employment",
+    "Format": "Format",
+    "Compatibility": "Compatibility",
+    "Category": "Category",
+    "Registration": "Official registration",
+    "Status": "Status",
+    "Date of employment": "Employment date",
+    "Experience": "Experience",
+    "Re-employment": "Re-employment",
+    "Full experience": "Full experience",
+    "Full experience in months": "Full experience in months",
+    "Experience in months": "Experience in months",
+    "Date of dismissal": "Dismissal date",
+    "Age": "Age"
+  },
+  "body": {
+    "false": "No",
+    "true": "Yes",
+    "0": "No",
+    "1": "Yes",
+    "status": {
+      "Employee": "Employee",
+      "Terminated": "Terminated",
+      "Limited": "Limited"
+    },
+    "city": {
+      "Bila Tserkva": "Bila Tserkva",
+      "Dnipro": "Dnipro",
+      "Kyiv": "Kyiv",
+      "Kropyvnytskyi": "Kropyvnytskyi",
+      "Mykolaiv": "Mykolaiv",
+      "Odesa": "Odesa",
+      "Poltava": "Poltava",
+      "Sumy": "Sumy",
+      "Kharkiv": "Kharkiv",
+      "Cherkasy": "Cherkasy",
+      "Chernihiv": "Chernihiv",
+      "Uzhhorod": "Uzhhorod",
+      "Wroclaw": "Wroclaw",
+      "Lodz": "Lodz",
+      "Bratislava": "Bratislava"
+    },
+    "country": {
+      "Ukraine": "Ukraine",
+      "Poland": "Poland",
+      "Slovakia": "Slovakia"
+    },
+    "qualification": {
+      "Specialist": "Specialist",
+      "Junior specialist": "Junior specialist"
+    },
+    "employmentType":{
+      "Full": "Full",
+      "Partial": "Partial"
+    },
+    "sex": {
+      "Male": "Male",
+      "Female": "Female"
+    },
+    "compatibility": {
+      "Yes": "Yes",
+      "No": "No"
+    },
+    "category": {
+      "HR-department": "HR-department"
+    },
+    "registration": {
+      "Individual": "Individual",
+      "Legal entity": "Legal entity",
+      "Private Entrepreneur": "Private Entrepreneur"
+    },
+    "employmentFormat": {
+      "Office/Clinic": "Office/Clinic",
+      "Remote": "Remote"
+    }
+  }
+}

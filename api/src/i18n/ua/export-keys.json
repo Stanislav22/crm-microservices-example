@@ -1,0 +1,93 @@
+{
+  "header": {
+    "User": "Користувач",
+    "Firstname": "Ім'я",
+    "Lastname": "Прізвище",
+    "Surname": "По-батькові",
+    "Position": "Посада",
+    "Phone": "Телефон",
+    "E-mail": "Пошта",
+    "City": "Місто",
+    "Country": "Країна",
+    "Qualification": "Кваліфікація",
+    "Departments": "Підрозділ",
+    "Managers": "Керівник",
+    "Sex": "Стать",
+    "Birthday": "Дата народження",
+    "Employment": "Зайнятість",
+    "Format": "Формат",
+    "Compatibility": "Сумісництво",
+    "Category": "Категорія",
+    "Registration": "Оф. оформлення",
+    "Status": "Статус",
+    "Date of employment": "Дата прийому",
+    "Experience": "Поточний стаж",
+    "Re-employment": "Повторне працевлаштування",
+    "Full experience": "Повний стаж",
+    "Full experience in months": "Повний стаж (в місяцях)",
+    "Experience in months": "Поточний стаж (в місяцях)",
+    "Date of dismissal": "Дата звільнення",
+    "Age": "Вік"
+  },
+  "body": {
+    "false": "Ні",
+    "true": "Так",
+    "0": "Ні",
+    "1": "Так",
+    "status": {
+      "Employee": "Працює",
+      "Terminated": "Звільнений",
+      "Limited": "Обмежений"
+    },
+    "city": {
+      "Bila Tserkva": "Біла Церква",
+      "Dnipro": "Дніпро",
+      "Kyiv": "Київ",
+      "Kropyvnytskyi": "Кропивницький",
+      "Mykolaiv": "Миколаїв",
+      "Odesa": "Одеса",
+      "Poltava": "Полтава",
+      "Sumy": "Суми",
+      "Kharkiv": "Харків",
+      "Cherkasy": "Черкаси",
+      "Chernihiv": "Чернігів",
+      "Uzhhorod": "Ужгород",
+      "Wroclaw": "Вроцлав",
+      "Lodz": "Лодзь",
+      "Bratislava": "Братислава"
+    },
+    "country": {
+      "Ukraine": "Україна",
+      "Poland": "Польща",
+      "Slovakia": "Словаччина"
+    },
+    "qualification": {
+      "Specialist": "Спеціаліст",
+      "Junior specialist": "Молодший спеціаліст"
+    },
+    "employmentType":{
+      "Full": "Повна",
+      "Partial": "Часткова"
+    },
+    "sex": {
+      "Male": "Чоловіча",
+      "Female": "Жіноча"
+    },
+    "compatibility": {
+      "Yes": "Так",
+      "No": "Ні"
+    },
+    "category": {
+      "HR-department": "HR-департмент"
+    },
+    "registration": {
+      "Individual": "Фізична особа",
+      "Legal entity": "Юридична особа",
+      "Private Entrepreneur": "ФОП"
+    },
+    "employmentFormat": {
+      "Office/Clinic": "Офіс/Клініка",
+      "Remote": "Віддалено"
+    }
+  }
+}

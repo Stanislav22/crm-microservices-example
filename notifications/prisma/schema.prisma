@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum NotificationCategory {
+  COMMENT_TAG
+  TASK
+  NEW_USER
+  THANKS
+  GROUP
+  NEWS
+  EVENTS
+  PRIORITY
+}
+
+model Notification {
+  id                  String               @id @default(uuid())
+  userId              Int
+  triggeredByUserId   Int?
+  triggeredByUserInfo Json? // { firstName, lastName, photo? }
+  category            NotificationCategory
+  title               String
+  message             String
+  sourceType          String
+  sourceId            Int
+  sourceName          String
+  sourceLink          String?
+  additionalInfo      Json?
+  
+  isRead   Boolean @default(false)
+  isPinned Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+  @@index([category])
+  @@index([createdAt])
+  @@index([isRead])
+  @@map("notifications")
+}
+
+model NotificationSettings {
+  id       String @id @default(uuid())
+  userId   Int    @unique
+  settings Json
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("notification_settings")
+}
